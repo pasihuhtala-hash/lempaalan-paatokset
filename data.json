@@ -1,7 +1,222 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T09:10:29+00:00",
+  "checked_at": "2026-12-03T13:36:38+00:00",
   "items": [
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Viranhaltijapäätökset",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-9",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Ilmoitusasiat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-8",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Tehtäväalueiden ajankohtaiset",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-7",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Laskujen hyväksymisoikeudet tehtävä-/vastuualueiden esihenkilöille talousarviovuodelle 2027",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-6",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Lempäälän kunnan liikuntatilojen ja -alueiden vuorojakoperiaatteet, vuorojen käyttöehdot ja yleissäännöt 1.1.2027 alkaen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-5",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Kehitysjohtajan ajankohtaiset asiat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-4",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Esityslistan hyväksyminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-3",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Pöytäkirjan tarkastajat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-2",
+      "published": ""
+    },
+    {
+      "title": "Hyvinvointi- ja elinvoimalautakunta 10.12.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-1",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Vastaus valtuustoaloitteeseen / Birgitan polun kunnostus- ja raivaustalkoot yhteistyössä yhdistysten kanssa",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-10",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Vastaus valtuustoaloitteeseen / Valtuustoaloite Palvelubussin palvelupäivien palauttamisesta takaisin viiteen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-9",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Vastaus valtuustoaloitteeseen / Toimenpideohjelmien laatiminen nuorten työllisyyden edistämiseksi Lempäälässä",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-8",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Kestävän kuntatalouden ohjelma",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-7",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Vuoden 2027 talousarvio ja 2027-2029 taloussuunnitelma",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-6",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Lempäälän kunnan konserniohje ja omistajapolitiikka",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-5",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Kärkihanke Asuntomessut Lempäälässä 2026&ndash;loppuraportti",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-4",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Kaavoitusohjelma 2027",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-3",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Pöytäkirjan tarkastajat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-2",
+      "published": ""
+    },
+    {
+      "title": "Kunnanvaltuusto 09.12.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-1",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Yhdyskuntajohtajan ajankohtaiset asiat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-24",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Viranhaltijoiden päätökset",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-23",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Ilmoitusasiat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-22",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Yhdyskuntalautakunnan kokousten ajankohdat vuonna 2027",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-21",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Laskujen hyväksymisoikeudet tehtävä-/vastuualueiden esihenkilöille talousarviovuodelle 2027",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-20",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Lekitek Oy:n vuosittainen palvelusopimuksen hintojen ja vastuunjaon tarkistus",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-19",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Rakennusvalvonnan taksan tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-18",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Maa-ainestaksan tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-17",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Ympäristönsuojeluviranomaisen taksan tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-16",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Ajoneuvojen siirrosta perittävän taksan tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-15",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Yleisten alueiden katu- ja sijoitusluvat - taksojen tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-14",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Lumen vastaanottomaksun vahvistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-13",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Saarikunnantie 33 sijoittamislupa ja poikkeamispäätös",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-12",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / 15037 Soitinmäen asemakaava ja asemakaavan muutos, luonnos",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-11",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Kaavoituksen taksan tarkistaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-10",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Haljastennokan, Mäyriän päätalon ja Säijän monitoimitalon taksojen tarkistus ja muuttaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-9",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Ulkoliikuntapaikkataksojen tarkistus ja muuttaminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-8",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Investointikoritusten ehdollinen päivitys 2027",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-7",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Hankintapäätös: Puitesopimus talotekniikan pienurakoista",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-6",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Kiinteistö- ja toimitilaohjelman päivitys 2027 sekä selvityksen käynnistäminen koskien Lempäälän Kuntakiinteistöt Oy:lle siirrettäviä kiinteistöjä",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-5",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Lempäälän ilmastotiekartta 2035",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-4",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Esityslistan hyväksyminen",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-3",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Pöytäkirjan tarkastajat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-2",
+      "published": ""
+    },
+    {
+      "title": "Yhdyskuntalautakunta 08.12.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-1",
+      "published": ""
+    },
     {
       "title": "Kunnanhallitus 30.11.2026 / Lautakuntien pöytäkirjat ja viranhaltijapäätökset",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-13",
@@ -35,221 +250,6 @@
     {
       "title": "Kunnanhallitus 30.11.2026 / Vuoden 2027 talousarvio ja 2027-2029 taloussuunnitelma",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-7",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Kärkihanke Asuntomessut Lempäälässä 2026&ndash;loppuraportti",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-6",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Lempäälän kunnan konserniohje ja omistajapolitiikka",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-5",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Kunnanjohtajan ajankohtaiset asiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-4",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Esityslistan hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-3",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Pöytäkirjan tarkastajat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-2",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 30.11.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-1",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Muut asiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-6",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Ruokapalvelupäällikön kuuleminen (45 min.)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-5",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Kasvatus- ja opetuslautakunnan puheenjohtajan kuuleminen &#10;(30 min.)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-4",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Esityslistan hyväksyminen (kohdat 1&ndash;3 yht. 5 min)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-3",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Pöytäkirjan tarkastajat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-2",
-      "published": ""
-    },
-    {
-      "title": "Tarkastuslautakunta 27.11.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-1",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 25.11.2026 / Vastaus oikaisuvaatimukseen sivistysjohtajan päätöksestä 16.9.2026 § 306/2026",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-4",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 25.11.2026 / Esityslistan hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-3",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 25.11.2026 / Pöytäkirjan tarkastajat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-2",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 25.11.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-1",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Viranhaltijapäätökset",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-8",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Ilmoitusasiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-7",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Tehtäväalueiden ajankohtaiset",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-6",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Sopimuksen päivittäminen Sisä-Suomen Elinvoimakeskuksen kanssa / Kuntaan osoittaminen ja kotoutumisen edistäminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-5",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Kehitysjohtajan ajankohtaiset asiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-4",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Esityslistan hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-3",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Pöytäkirjan tarkastajat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-2",
-      "published": ""
-    },
-    {
-      "title": "Hyvinvointi- ja elinvoimalautakunta 19.11.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026562-1",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Viranhaltijapäätökset",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-10",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Kasvatus- ja opetuslautakunnan ilmoitusasiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-9",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Kasvatus- ja opetuslautakunnan lausunto Lupa- ja valvontaviraston lausunto- ja selvityspyyntöön valvonta-asiassa LVV-U/90835/2026",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-8",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Sivistysjohtajan esittelemät ajankohtaiset asiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-7",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Lempäälän kunnan alakoulujen oppilaaksiottoalueen muutos 1.8.2027 alkaen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-6",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Kasvatus- ja opetuslautakunnan vuoden 2026 talousarvion palvelusuunnitelman tarkistaminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-5",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Vastaus oikaisuvaatimukseen sivistysjohtajan päätöksestä 16.9.2026 § 306/2026",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-4",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Esityslistan hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-3",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Pöytäkirjan tarkastajat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-2",
-      "published": ""
-    },
-    {
-      "title": "Kasvatus- ja opetuslautakunta 17.11.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026576-1",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Ilmoitusasiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-16",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Lautakuntien pöytäkirjat ja viranhaltijapäätökset",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-15",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Kunnanvaltuuston 28.10.2026 pidetyn kokouksen täytäntöönpano ja laillisuus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-14",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Vastaus valtuustoaloitteeseen / Birgitan polun kunnostus- ja raivaustalkoot yhteistyössä yhdistysten kanssa",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-13",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Vastaus valtuustoaloitteeseen / Valtuustoaloite Palvelubussin palvelupäivien palauttamisesta takaisin viiteen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-12",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Pirkanmaan kuntien, hyvinvointialueen ja Pirkanmaan liiton kumppanuussopimuksen hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-11",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Katujen kunnossapitoa, taajamametsien hoitoa sekä leikkipaikkatarkastuksia ja -korjauksia koskevien toimintojen siirtäminen Lekitek Oy:lle liikkeenluovutuksena sekä liikkeenluovutussopimuksen hyväksyminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-10",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Kerrostalotonttien kannustemalli &ndash; kahden vuoden vuokravapaus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-9",
-      "published": ""
-    },
-    {
-      "title": "Kunnanhallitus 16.11.2026 / Määräalojen vaihto &ndash; kiinteistönluovutus vaihtokirjalla",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026578-8",
       "published": ""
     }
   ]
