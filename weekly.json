@@ -1,71 +1,78 @@
 {
-  "week": 48,
+  "week": 49,
   "year": 2026,
-  "published": "2026-11-27",
+  "published": "2026-12-04",
   "notice": "Kooste perustuu julkisiin kokousasioiden otsikoihin. Se ei ole päätöspöytäkirjojen eikä asiakirjasisältöjen tekoälytiivistelmä.",
   "items": [
     {
-      "title": "Ruokapalvelupäällikön kuuleminen (45 min.)",
-      "body": "Tarkastuslautakunta",
-      "meeting_date": "2026-11-27",
-      "status": "Kokousasia (päätöstä ei vahvistettu)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026586-5"
+      "title": "15037 Soitinmäen asemakaava ja asemakaavan muutos, luonnos",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-11"
+    },
+    {
+      "title": "Investointikoritusten ehdollinen päivitys 2027",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-7"
+    },
+    {
+      "title": "Lekitek Oy:n vuosittainen palvelusopimuksen hintojen ja vastuunjaon tarkistus",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-19"
+    },
+    {
+      "title": "Rakennusvalvonnan taksan tarkistaminen",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-18"
+    },
+    {
+      "title": "Vastaus valtuustoaloitteeseen / Valtuustoaloite Palvelubussin palvelupäivien palauttamisesta takaisin viiteen",
+      "body": "Kunnanvaltuusto",
+      "meeting_date": "2026-12-09",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-9"
+    },
+    {
+      "title": "Vuoden 2027 talousarvio ja 2027-2029 taloussuunnitelma",
+      "body": "Kunnanvaltuusto",
+      "meeting_date": "2026-12-09",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-6"
+    },
+    {
+      "title": "Laskujen hyväksymisoikeudet tehtävä-/vastuualueiden esihenkilöille talousarviovuodelle 2027",
+      "body": "Hyvinvointi- ja elinvoimalautakunta",
+      "meeting_date": "2026-12-10",
+      "status": "Tulossa käsittelyyn",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026581-6"
     },
     {
       "title": "Lempäälän kunnan ja Lempäälän Kehitys Oy:n välinen sopimus elinkeino- ja matkailupalvelujen hankinnasta vuodelle 2027",
       "body": "Kunnanhallitus",
       "meeting_date": "2026-11-30",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-10"
     },
     {
-      "title": "Vuoden 2027 talousarvio ja 2027-2029 taloussuunnitelma",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
+      "title": "Ajoneuvojen siirrosta perittävän taksan tarkistaminen",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
       "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-7"
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-15"
     },
     {
-      "title": "Katujen kunnossapitoa, taajamametsien hoitoa sekä leikkipaikkatarkastuksia ja -korjauksia koskevien toimintojen siirtäminen Lekitek Oy:lle liikkeenluovutuksena sekä liikkeenluovutussopimuksen hyväksyminen",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
+      "title": "Haljastennokan, Mäyriän päätalon ja Säijän monitoimitalon taksojen tarkistus ja muuttaminen",
+      "body": "Yhdyskuntalautakunta",
+      "meeting_date": "2026-12-08",
       "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-11"
-    },
-    {
-      "title": "Kestävän kuntatalouden ohjelma",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
-      "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-9"
-    },
-    {
-      "title": "Kärkihanke Asuntomessut Lempäälässä 2026–loppuraportti",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
-      "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-6"
-    },
-    {
-      "title": "Lempäälän kunnan konserniohje ja omistajapolitiikka",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
-      "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-5"
-    },
-    {
-      "title": "Yhteistoimintamenettelyn päättyminen ja neuvottelutuloksen hyväksyminen",
-      "body": "Kunnanhallitus",
-      "meeting_date": "2026-11-30",
-      "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026580-8"
-    },
-    {
-      "title": "Vastaus oikaisuvaatimukseen sivistysjohtajan päätöksestä 16.9.2026 § 306/2026",
-      "body": "Kasvatus- ja opetuslautakunta",
-      "meeting_date": "2026-11-25",
-      "status": "Kokousasia (päätöstä ei vahvistettu)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026585-4"
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-9"
     }
   ]
 }
