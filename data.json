@@ -1,7 +1,37 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T21:03:56+00:00",
+  "checked_at": "2026-12-11T22:10:13+00:00",
   "items": [
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Muut asiat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-6",
+      "published": ""
+    },
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Tilintarkastuksen väliraportti (45 min.)",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-5",
+      "published": ""
+    },
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Talouspäällikön kuuleminen (45 min.)",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-4",
+      "published": ""
+    },
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Esityslistan hyväksyminen (kohdat 1&ndash;3 yht. 5 min)",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-3",
+      "published": ""
+    },
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Pöytäkirjan tarkastajat",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-2",
+      "published": ""
+    },
+    {
+      "title": "Tarkastuslautakunta 18.12.2026 / Kokouksen laillisuus ja päätösvaltaisuus",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-1",
+      "published": ""
+    },
     {
       "title": "Kasvatus- ja opetuslautakunta 15.12.2026 / Viranhaltijapäätökset",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-10",
@@ -220,36 +250,6 @@
     {
       "title": "Yhdyskuntalautakunta 08.12.2026 / Viranhaltijoiden päätökset",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-23",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Ilmoitusasiat",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-22",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Yhdyskuntalautakunnan kokousten ajankohdat vuonna 2027",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-21",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Laskujen hyväksymisoikeudet tehtävä-/vastuualueiden esihenkilöille talousarviovuodelle 2027",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-20",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Lekitek Oy:n vuosittainen palvelusopimuksen hintojen ja vastuunjaon tarkistus",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-19",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Rakennusvalvonnan taksan tarkistaminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-18",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Maa-ainestaksan tarkistaminen",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-17",
       "published": ""
     }
   ]
