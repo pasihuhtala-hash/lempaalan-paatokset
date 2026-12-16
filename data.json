@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T01:24:03+00:00",
+  "checked_at": "2026-12-16T16:09:16+00:00",
   "items": [
     {
       "title": "Tarkastuslautakunta 18.12.2026 / Muut asiat",
@@ -193,6 +193,11 @@
       "published": ""
     },
     {
+      "title": "Kunnanvaltuusto 09.12.2026 / Valtuustoaloitteet",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-11",
+      "published": ""
+    },
+    {
       "title": "Kunnanvaltuusto 09.12.2026 / Vastaus valtuustoaloitteeseen / Birgitan polun kunnostus- ja raivaustalkoot yhteistyössä yhdistysten kanssa",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-10",
       "published": ""
@@ -245,11 +250,6 @@
     {
       "title": "Yhdyskuntalautakunta 08.12.2026 / Yhdyskuntajohtajan ajankohtaiset asiat",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-24",
-      "published": ""
-    },
-    {
-      "title": "Yhdyskuntalautakunta 08.12.2026 / Viranhaltijoiden päätökset",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026575-23",
       "published": ""
     }
   ]
