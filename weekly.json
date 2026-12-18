@@ -1,78 +1,78 @@
 {
-  "week": 50,
+  "week": 51,
   "year": 2026,
-  "published": "2026-12-12",
+  "published": "2026-12-18",
   "notice": "Kooste perustuu julkisiin kokousasioiden otsikoihin. Se ei ole päätöspöytäkirjojen eikä asiakirjasisältöjen tekoälytiivistelmä.",
   "items": [
     {
       "title": "Kunnanhallituksen alaisen vuoden 2026 talousarvion palvelusuunnitelman päivitys",
       "body": "Kunnanhallitus",
       "meeting_date": "2026-12-14",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026583-10"
     },
     {
       "title": "Sivistyspalveluiden seudulliset tilannekatsaukset 2025 – Varhaiskasvatus, esi- ja perusopetus sekä lukiokoulutus",
       "body": "Kasvatus- ja opetuslautakunta",
       "meeting_date": "2026-12-15",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-6"
+    },
+    {
+      "title": "Talouspäällikön kuuleminen (45 min.)",
+      "body": "Tarkastuslautakunta",
+      "meeting_date": "2026-12-18",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-4"
     },
     {
       "title": "Moisio-Hakkarin asemakaava ja asemakaavan muutos, Hollon radanoikaisu",
       "body": "Kunnanhallitus",
       "meeting_date": "2026-12-14",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026583-6"
     },
     {
       "title": "Laskujen hyväksymisoikeudet tehtävä-/vastuualueiden esihenkilöille talousarviovuodelle 2027",
       "body": "Kasvatus- ja opetuslautakunta",
       "meeting_date": "2026-12-15",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-5"
     },
     {
       "title": "Vastaus valtuustoaloitteeseen: Valtuustoaloite Lempäälän on torjuttava maksuttoman toisen asteen koulutuksen romuttaminen",
       "body": "Kasvatus- ja opetuslautakunta",
       "meeting_date": "2026-12-15",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026584-7"
     },
     {
-      "title": "Talouspäällikön kuuleminen (45 min.)",
+      "title": "Tilintarkastuksen väliraportti (45 min.)",
       "body": "Tarkastuslautakunta",
       "meeting_date": "2026-12-18",
-      "status": "Tulossa käsittelyyn",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-4"
-    },
-    {
-      "title": "Vastaus valtuustoaloitteeseen / Valtuustoaloite Palvelubussin palvelupäivien palauttamisesta takaisin viiteen",
-      "body": "Kunnanvaltuusto",
-      "meeting_date": "2026-12-09",
       "status": "Kokousasia (päätöstä ei vahvistettu)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-9"
-    },
-    {
-      "title": "Vuoden 2027 talousarvio ja 2027-2029 taloussuunnitelma",
-      "body": "Kunnanvaltuusto",
-      "meeting_date": "2026-12-09",
-      "status": "Kokousasia (päätöstä ei vahvistettu)",
-      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026579-6"
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026592-5"
     },
     {
       "title": "Kiinteistö- ja toimitilaohjelman päivitys 2027 sekä selvityksen käynnistäminen koskien Lempäälän Kuntakiinteistöt Oy:lle siirrettäviä kiinteistöjä",
       "body": "Kunnanhallitus",
       "meeting_date": "2026-12-14",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026583-5"
     },
     {
       "title": "Kunnanvaltuuston 9.12.2026 pidetyn kokouksen täytäntöönpano ja laillisuus",
       "body": "Kunnanhallitus",
       "meeting_date": "2026-12-14",
-      "status": "Tulossa käsittelyyn",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
       "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026583-11"
+    },
+    {
+      "title": "Sopimus käyttöoikeudesta ja vuokra-alueen järjestelystä, Pirkanmaan vankila",
+      "body": "Kunnanhallitus",
+      "meeting_date": "2026-12-14",
+      "status": "Kokousasia (päätöstä ei vahvistettu)",
+      "url": "https://lempaala10.oncloudos.com:443/cgi/DREQUEST.PHP?page=meetingitem&id=2026583-8"
     }
   ]
 }
