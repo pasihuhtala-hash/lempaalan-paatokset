@@ -30,12 +30,16 @@ footer{font-size:.88rem;margin:24px 0;color:#526477}
  if(!response.ok) throw Error('Ei saatavilla');
  const d=await response.json();
  target.replaceChildren();
- if(!d.published||!Array.isArray(d.items)||!d.items.length){
+ if(!d.published){
  target.textContent='Ensimmäistä viikkokatsausta ei ole vielä julkaistu. Se valmistuu perjantain ajossa.';return;
  }
+ if(!Array.isArray(d.items)) throw Error('Virheellinen viikkokatsaus');
  const meta=document.createElement('p');meta.className='muted';
  meta.textContent='Viikko '+d.week+' / '+d.year+' · julkaistu '+new Date(d.published+'T12:00:00').toLocaleDateString('fi-FI');target.append(meta);
  const notice=document.createElement('p');notice.textContent=d.notice;target.append(notice);
+ if(!d.items.length){
+ const empty=document.createElement('p');empty.textContent='Tähän katsaukseen ei löytynyt uusia kokousasioita.';target.append(empty);return;
+ }
  for(const item of d.items){
  const u=new URL(item.url);
  if(u.protocol!=='https:'||u.hostname!=='lempaala10.oncloudos.com') continue;

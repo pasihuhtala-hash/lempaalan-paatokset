@@ -37,7 +37,8 @@ for row in data.get("items",[]):
                      "_score":sum(3 for k in keywords if k in subject.lower())+(2 if day>=today else 0)})
 articles.sort(key=lambda x:(-x["_score"],x["meeting_date"],x["title"]))
 for item in articles:item.pop("_score")
-out={"week":today.isocalendar().week,"year":today.year,"published":today.isoformat(),
+iso_year, iso_week, _ = today.isocalendar()
+out={"week":iso_week,"year":iso_year,"published":today.isoformat(),
      "notice":"Kooste perustuu julkisiin kokousasioiden otsikoihin. Se ei ole päätöspöytäkirjojen eikä asiakirjasisältöjen tekoälytiivistelmä.",
      "items":articles[:10]}
 Path("weekly.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
